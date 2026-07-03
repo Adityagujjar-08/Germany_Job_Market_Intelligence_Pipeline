@@ -1,0 +1,31 @@
+{"timestamp":"2026-06-10T14:08:02.112304Z","level":"info","event":"setup plugin alembic.autogenerate.schemas","logger":"alembic.runtime.plugins","filename":"plugins.py","lineno":37}
+{"timestamp":"2026-06-10T14:08:02.112567Z","level":"info","event":"setup plugin alembic.autogenerate.tables","logger":"alembic.runtime.plugins","filename":"plugins.py","lineno":37}
+{"timestamp":"2026-06-10T14:08:02.112647Z","level":"info","event":"setup plugin alembic.autogenerate.types","logger":"alembic.runtime.plugins","filename":"plugins.py","lineno":37}
+{"timestamp":"2026-06-10T14:08:02.112689Z","level":"info","event":"setup plugin alembic.autogenerate.constraints","logger":"alembic.runtime.plugins","filename":"plugins.py","lineno":37}
+{"timestamp":"2026-06-10T14:08:02.112722Z","level":"info","event":"setup plugin alembic.autogenerate.defaults","logger":"alembic.runtime.plugins","filename":"plugins.py","lineno":37}
+{"timestamp":"2026-06-10T14:08:02.112755Z","level":"info","event":"setup plugin alembic.autogenerate.comments","logger":"alembic.runtime.plugins","filename":"plugins.py","lineno":37}
+{"timestamp":"2026-06-10T14:08:11.494282Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":209}
+{"timestamp":"2026-06-10T14:08:11.494753Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/job_scraper_dag.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-10T14:08:15.310066Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-06-10T14:08:15.310244Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-06-10T14:08:15.310306Z","level":"info","event":"Current task name:scrape_stepstone_jobs","logger":"task.stdout"}
+{"timestamp":"2026-06-10T14:08:15.310359Z","level":"info","event":"Dag name:job_scraper_pipeline","logger":"task.stdout"}
+{"timestamp":"2026-06-10T14:08:15.351550Z","level":"info","event":"Starting StepStone scraping","logger":"task.stdout"}
+{"timestamp":"2026-06-10T14:08:45.656699Z","level":"info","event":"Scraping page 1","logger":"task.stdout"}
+{"timestamp":"2026-06-10T14:08:56.976021Z","level":"info","event":"Scraping page 1","logger":"task.stdout"}
+{"timestamp":"2026-06-10T14:09:10.472837Z","level":"info","event":"Scraping page 1","logger":"task.stdout"}
+{"timestamp":"2026-06-10T14:09:19.874352Z","level":"info","event":"Page 1 failed: RetryError[<Future at 0x7324e5a88b90 state=finished raised FeatureNotFound>]","logger":"task.stdout"}
+{"timestamp":"2026-06-10T14:09:22.746093Z","level":"info","event":"Scraping page 2","logger":"task.stdout"}
+{"timestamp":"2026-06-10T14:09:34.022589Z","level":"info","event":"Scraping page 2","logger":"task.stdout"}
+{"timestamp":"2026-06-10T14:09:47.558753Z","level":"info","event":"Scraping page 2","logger":"task.stdout"}
+{"timestamp":"2026-06-10T14:09:56.673238Z","level":"info","event":"Page 2 failed: RetryError[<Future at 0x7324e4369250 state=finished raised FeatureNotFound>]","logger":"task.stdout"}
+{"timestamp":"2026-06-10T14:10:00.496391Z","level":"info","event":"Scraping page 3","logger":"task.stdout"}
+{"timestamp":"2026-06-10T14:10:12.426731Z","level":"info","event":"Scraping page 3","logger":"task.stdout"}
+{"timestamp":"2026-06-10T14:10:26.272962Z","level":"info","event":"Scraping page 3","logger":"task.stdout"}
+{"timestamp":"2026-06-10T14:10:35.434698Z","level":"info","event":"Page 3 failed: RetryError[<Future at 0x7324e4d4b650 state=finished raised FeatureNotFound>]","logger":"task.stdout"}
+{"timestamp":"2026-06-10T14:10:39.192273Z","level":"info","event":"Scraping page 4","logger":"task.stdout"}
+{"timestamp":"2026-06-10T14:10:50.504596Z","level":"info","event":"Scraping page 4","logger":"task.stdout"}
+{"timestamp":"2026-06-10T14:11:04.145964Z","level":"info","event":"Scraping page 4","logger":"task.stdout"}
+{"timestamp":"2026-06-10T14:11:12.478106Z","level":"info","event":"Page 4 failed: RetryError[<Future at 0x7324e5a3e6c0 state=finished raised FeatureNotFound>]","logger":"task.stdout"}
+{"timestamp":"2026-06-10T14:11:15.657396Z","level":"info","event":"Scraping page 5","logger":"task.stdout"}
+{"timestamp":"2026-06-10T14:11:18.395468Z","level":"error","event":"Process terminated by signal. For more information, see https://airflow.apache.org/docs/apache-airflow/stable/troubleshooting.html#process-terminated-by-signal.","signal":-2,"signal_name":"SIGINT","logger":"task"}

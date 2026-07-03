@@ -1,0 +1,265 @@
+{"timestamp":"2026-06-11T15:43:10.946116Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T15:43:10.958507Z","level":"info","event":"Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:43:10.974750Z","level":"info","event":"Rows in CSV: 125","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:43:11.007127Z","level":"info","event":"Data committed to DB","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:43:41.438750Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T15:43:41.450646Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:43:41.456835Z","level":"info","event":"❌ DB Error: connection to server at \"localhost\" (127.0.0.1), port 5432 failed: fe_sendauth: no password supplied","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:43:41.456924Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:43:55.981979Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T15:43:55.996156Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:43:56.002030Z","level":"info","event":"❌ DB Error: connection to server at \"localhost\" (127.0.0.1), port 5432 failed: fe_sendauth: no password supplied","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:43:56.002133Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:44:26.269857Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T15:44:26.285215Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:44:26.291303Z","level":"info","event":"❌ DB Error: connection to server at \"localhost\" (127.0.0.1), port 5432 failed: fe_sendauth: no password supplied","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:44:26.291387Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:44:56.509848Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T15:44:56.519996Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:44:56.526446Z","level":"info","event":"❌ DB Error: connection to server at \"localhost\" (127.0.0.1), port 5432 failed: fe_sendauth: no password supplied","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:44:56.526541Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:45:26.751911Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T15:45:26.768786Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:45:26.768848Z","level":"info","event":"❌ DB Error: connection to server at \"localhost\" (127.0.0.1), port 5432 failed: fe_sendauth: no password supplied","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:45:26.768877Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:45:56.990539Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T15:45:57.006981Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:45:57.007049Z","level":"info","event":"❌ DB Error: connection to server at \"localhost\" (127.0.0.1), port 5432 failed: fe_sendauth: no password supplied","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:45:57.007086Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:46:27.357753Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T15:46:27.377737Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:46:27.377804Z","level":"info","event":"❌ DB Error: connection to server at \"localhost\" (127.0.0.1), port 5432 failed: fe_sendauth: no password supplied","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:46:27.377832Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:46:57.496115Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T15:46:57.526060Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:46:57.526325Z","level":"info","event":"❌ DB Error: connection to server at \"localhost\" (127.0.0.1), port 5432 failed: fe_sendauth: no password supplied","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:46:57.526372Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:47:27.815645Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T15:47:27.853295Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:47:27.853364Z","level":"info","event":"❌ DB Error: connection to server at \"localhost\" (127.0.0.1), port 5432 failed: fe_sendauth: no password supplied","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:47:27.853388Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:47:58.064066Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T15:47:58.145504Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:47:58.145794Z","level":"info","event":"❌ DB Error: connection to server at \"localhost\" (127.0.0.1), port 5432 failed: fe_sendauth: no password supplied","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:47:58.145847Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:48:28.576067Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T15:48:28.646026Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:48:28.646094Z","level":"info","event":"❌ DB Error: connection to server at \"localhost\" (127.0.0.1), port 5432 failed: fe_sendauth: no password supplied","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:48:28.646130Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:48:58.884659Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T15:48:58.908379Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:48:58.908455Z","level":"info","event":"❌ DB Error: connection to server at \"localhost\" (127.0.0.1), port 5432 failed: fe_sendauth: no password supplied","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:48:58.908486Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:49:29.155148Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T15:49:29.164857Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:49:29.171671Z","level":"info","event":"❌ DB Error: connection to server at \"localhost\" (127.0.0.1), port 5432 failed: fe_sendauth: no password supplied","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:49:29.171764Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:49:59.401358Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T15:49:59.425541Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:49:59.431091Z","level":"info","event":"❌ DB Error: connection to server at \"localhost\" (127.0.0.1), port 5432 failed: fe_sendauth: no password supplied","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:49:59.431171Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:50:29.481692Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T15:50:29.502030Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:50:29.503378Z","level":"info","event":"❌ DB Error: connection to server at \"localhost\" (127.0.0.1), port 5432 failed: fe_sendauth: no password supplied","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:50:29.503447Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:50:59.662338Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T15:50:59.697458Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:50:59.697548Z","level":"info","event":"❌ DB Error: connection to server at \"localhost\" (127.0.0.1), port 5432 failed: fe_sendauth: no password supplied","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:50:59.697576Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:51:29.864509Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T15:51:29.883263Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:51:29.883329Z","level":"info","event":"❌ DB Error: connection to server at \"localhost\" (127.0.0.1), port 5432 failed: fe_sendauth: no password supplied","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:51:29.883364Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:52:00.089719Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T15:52:00.107528Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:52:00.113663Z","level":"info","event":"❌ DB Error: connection to server at \"localhost\" (127.0.0.1), port 5432 failed: fe_sendauth: no password supplied","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:52:00.113754Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:52:30.140346Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T15:52:30.151756Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:52:30.159824Z","level":"info","event":"❌ DB Error: connection to server at \"localhost\" (127.0.0.1), port 5432 failed: fe_sendauth: no password supplied","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:52:30.159936Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:53:00.532938Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T15:53:00.543270Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:53:00.549451Z","level":"info","event":"❌ DB Error: connection to server at \"localhost\" (127.0.0.1), port 5432 failed: fe_sendauth: no password supplied","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:53:00.549560Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:53:30.779587Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T15:53:30.794403Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:53:30.800675Z","level":"info","event":"❌ DB Error: connection to server at \"localhost\" (127.0.0.1), port 5432 failed: fe_sendauth: no password supplied","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:53:30.800769Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:54:01.122575Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T15:54:01.136979Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:54:01.144277Z","level":"info","event":"❌ DB Error: connection to server at \"localhost\" (127.0.0.1), port 5432 failed: fe_sendauth: no password supplied","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:54:01.144364Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:54:31.573177Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T15:54:31.588657Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:54:31.594818Z","level":"info","event":"❌ DB Error: connection to server at \"localhost\" (127.0.0.1), port 5432 failed: fe_sendauth: no password supplied","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:54:31.594922Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:55:01.852072Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T15:55:01.866900Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:55:01.873076Z","level":"info","event":"❌ DB Error: connection to server at \"localhost\" (127.0.0.1), port 5432 failed: fe_sendauth: no password supplied","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:55:01.873188Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:55:32.332561Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T15:55:32.351241Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:55:32.357783Z","level":"info","event":"❌ DB Error: connection to server at \"localhost\" (127.0.0.1), port 5432 failed: fe_sendauth: no password supplied","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:55:32.357894Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:56:02.760502Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T15:56:02.771327Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:56:02.777806Z","level":"info","event":"❌ DB Error: connection to server at \"localhost\" (127.0.0.1), port 5432 failed: fe_sendauth: no password supplied","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:56:02.777899Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:56:33.077055Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T15:56:33.092726Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:56:33.099360Z","level":"info","event":"❌ DB Error: connection to server at \"localhost\" (127.0.0.1), port 5432 failed: fe_sendauth: no password supplied","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:56:33.099456Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:57:03.406124Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T15:57:03.422428Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:57:03.429268Z","level":"info","event":"❌ DB Error: connection to server at \"localhost\" (127.0.0.1), port 5432 failed: fe_sendauth: no password supplied","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:57:03.429358Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:57:33.769239Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T15:57:33.785754Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:57:33.792721Z","level":"info","event":"❌ DB Error: connection to server at \"localhost\" (127.0.0.1), port 5432 failed: fe_sendauth: no password supplied","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:57:33.792822Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:58:04.053809Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T15:58:04.071190Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:58:04.079226Z","level":"info","event":"❌ DB Error: connection to server at \"localhost\" (127.0.0.1), port 5432 failed: fe_sendauth: no password supplied","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:58:04.079310Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:58:34.471543Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T15:58:34.482521Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:58:34.488837Z","level":"info","event":"❌ DB Error: connection to server at \"localhost\" (127.0.0.1), port 5432 failed: fe_sendauth: no password supplied","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:58:34.488936Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:59:04.738807Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T15:59:04.752387Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:59:04.759471Z","level":"info","event":"❌ DB Error: connection to server at \"localhost\" (127.0.0.1), port 5432 failed: fe_sendauth: no password supplied","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:59:04.759557Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:59:35.091582Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T15:59:35.108181Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:59:35.114506Z","level":"info","event":"❌ DB Error: connection to server at \"localhost\" (127.0.0.1), port 5432 failed: fe_sendauth: no password supplied","logger":"task.stdout"}
+{"timestamp":"2026-06-11T15:59:35.114600Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:00:05.375889Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T16:00:05.389997Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:00:05.397708Z","level":"info","event":"❌ DB Error: connection to server at \"localhost\" (127.0.0.1), port 5432 failed: fe_sendauth: no password supplied","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:00:05.397805Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:00:35.656695Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T16:00:35.672826Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:00:35.683245Z","level":"info","event":"❌ DB Error: connection to server at \"localhost\" (127.0.0.1), port 5432 failed: fe_sendauth: no password supplied","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:00:35.683327Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:01:05.896077Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T16:01:05.911039Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:01:05.922533Z","level":"info","event":"❌ DB Error: connection to server at \"localhost\" (127.0.0.1), port 5432 failed: FATAL:  password authentication failed for user \"postgres\"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:01:05.922643Z","level":"info","event":"connection to server at \"localhost\" (127.0.0.1), port 5432 failed: FATAL:  password authentication failed for user \"postgres\"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:01:05.922675Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:01:36.091614Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T16:01:36.111384Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:01:36.116345Z","level":"info","event":"❌ DB Error: connection to server at \"localhost\" (127.0.0.1), port 5432 failed: FATAL:  password authentication failed for user \"postgres\"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:01:36.116426Z","level":"info","event":"connection to server at \"localhost\" (127.0.0.1), port 5432 failed: FATAL:  password authentication failed for user \"postgres\"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:01:36.116452Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:02:06.237466Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T16:02:06.253294Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:02:06.259333Z","level":"info","event":"❌ DB Error: connection to server at \"localhost\" (127.0.0.1), port 5432 failed: FATAL:  password authentication failed for user \"postgres\"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:02:06.259435Z","level":"info","event":"connection to server at \"localhost\" (127.0.0.1), port 5432 failed: FATAL:  password authentication failed for user \"postgres\"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:02:06.259471Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:02:36.343678Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T16:02:36.369472Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:02:36.369540Z","level":"info","event":"❌ DB Error: connection to server at \"localhost\" (127.0.0.1), port 5432 failed: FATAL:  password authentication failed for user \"postgres\"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:02:36.369570Z","level":"info","event":"connection to server at \"localhost\" (127.0.0.1), port 5432 failed: FATAL:  password authentication failed for user \"postgres\"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:02:36.369599Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:03:06.667532Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T16:03:06.685513Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:03:06.690777Z","level":"info","event":"❌ DB Error: connection to server at \"localhost\" (127.0.0.1), port 5432 failed: FATAL:  password authentication failed for user \"postgres\"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:03:06.690872Z","level":"info","event":"connection to server at \"localhost\" (127.0.0.1), port 5432 failed: FATAL:  password authentication failed for user \"postgres\"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:03:06.690907Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:03:37.067123Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T16:03:37.084299Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:03:37.092223Z","level":"info","event":"❌ DB Error: connection to server at \"localhost\" (127.0.0.1), port 5432 failed: FATAL:  password authentication failed for user \"postgres\"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:03:37.092348Z","level":"info","event":"connection to server at \"localhost\" (127.0.0.1), port 5432 failed: FATAL:  password authentication failed for user \"postgres\"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:03:37.092412Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:04:07.525318Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T16:04:07.548370Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:04:07.553995Z","level":"info","event":"❌ DB Error: connection to server at \"localhost\" (127.0.0.1), port 5432 failed: FATAL:  password authentication failed for user \"postgres\"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:04:07.554083Z","level":"info","event":"connection to server at \"localhost\" (127.0.0.1), port 5432 failed: FATAL:  password authentication failed for user \"postgres\"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:04:07.554109Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:04:38.124360Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T16:04:38.152501Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:04:38.160149Z","level":"info","event":"❌ DB Error: connection to server at \"localhost\" (127.0.0.1), port 5432 failed: FATAL:  password authentication failed for user \"postgres\"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:04:38.160288Z","level":"info","event":"connection to server at \"localhost\" (127.0.0.1), port 5432 failed: FATAL:  password authentication failed for user \"postgres\"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:04:38.160344Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:05:08.566780Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T16:05:08.576900Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:05:08.588871Z","level":"info","event":"❌ DB Error: connection to server at \"localhost\" (127.0.0.1), port 5432 failed: FATAL:  password authentication failed for user \"postgres\"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:05:08.588980Z","level":"info","event":"connection to server at \"localhost\" (127.0.0.1), port 5432 failed: FATAL:  password authentication failed for user \"postgres\"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:05:08.589007Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:05:38.796315Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T16:05:38.809120Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:05:38.817807Z","level":"info","event":"📊 Rows in CSV: 125","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:05:38.839563Z","level":"info","event":"✅ Data inserted successfully","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:06:09.190966Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T16:06:09.208112Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:06:09.215304Z","level":"info","event":"📊 Rows in CSV: 125","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:06:09.243276Z","level":"info","event":"✅ Data inserted successfully","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:06:39.896079Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T16:06:39.912931Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:06:39.918325Z","level":"info","event":"📊 Rows in CSV: 125","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:06:39.946960Z","level":"info","event":"✅ Data inserted successfully","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:07:10.337596Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T16:07:10.365519Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:07:10.365592Z","level":"info","event":"📊 Rows in CSV: 125","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:07:10.385818Z","level":"info","event":"✅ Data inserted successfully","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:07:40.651696Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T16:07:40.670879Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:07:40.676696Z","level":"info","event":"📊 Rows in CSV: 125","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:07:40.703118Z","level":"info","event":"✅ Data inserted successfully","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:08:11.127298Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T16:08:11.146191Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:08:11.151751Z","level":"info","event":"📊 Rows in CSV: 125","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:08:11.179386Z","level":"info","event":"✅ Data inserted successfully","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:08:41.203103Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T16:08:41.213895Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:08:41.247097Z","level":"info","event":"📊 Rows in CSV: 125","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:08:41.262780Z","level":"info","event":"✅ Data inserted successfully","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:09:11.664340Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T16:09:11.677587Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:09:11.706264Z","level":"info","event":"📊 Rows in CSV: 125","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:09:11.724977Z","level":"info","event":"✅ Data inserted successfully","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:09:42.115233Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T16:09:42.126770Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:09:42.142548Z","level":"info","event":"📊 Rows in CSV: 125","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:09:42.169427Z","level":"info","event":"✅ Data inserted successfully","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:10:12.537066Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T16:10:12.552306Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:10:12.567994Z","level":"info","event":"📊 Rows in CSV: 125","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:10:12.603274Z","level":"info","event":"✅ Data inserted successfully","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:10:42.876114Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T16:10:42.895632Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:10:42.909245Z","level":"info","event":"📊 Rows in CSV: 125","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:10:42.932542Z","level":"info","event":"✅ Data inserted successfully","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:11:13.232085Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T16:11:13.246929Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:11:13.289435Z","level":"info","event":"📊 Rows in CSV: 125","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:11:13.298334Z","level":"info","event":"✅ Data inserted successfully","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:11:43.608697Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T16:11:43.621700Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:11:43.660282Z","level":"info","event":"📊 Rows in CSV: 125","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:11:43.668858Z","level":"info","event":"✅ Data inserted successfully","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:12:14.108813Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T16:12:14.119380Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:12:14.133099Z","level":"info","event":"📊 Rows in CSV: 125","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:12:14.163516Z","level":"info","event":"✅ Data inserted successfully","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:12:44.668203Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T16:12:44.680627Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:12:44.694281Z","level":"info","event":"📊 Rows in CSV: 125","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:12:44.725606Z","level":"info","event":"✅ Data inserted successfully","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:13:15.047661Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T16:13:15.058830Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:13:15.072059Z","level":"info","event":"📊 Rows in CSV: 125","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:13:15.095279Z","level":"info","event":"✅ Data inserted successfully","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:13:45.358857Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T16:13:45.388561Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:13:45.409441Z","level":"info","event":"📊 Rows in CSV: 125","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:13:45.427741Z","level":"info","event":"✅ Data inserted successfully","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:14:15.746091Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T16:14:15.760966Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:14:15.775541Z","level":"info","event":"📊 Rows in CSV: 125","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:14:15.802675Z","level":"info","event":"✅ Data inserted successfully","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:14:46.317601Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/services/test.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-11T16:14:46.332568Z","level":"info","event":"📂 Loading CSV: /home/pranav/airflow/dags/data/jobs_20260611_172114.csv","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:14:46.347290Z","level":"info","event":"📊 Rows in CSV: 125","logger":"task.stdout"}
+{"timestamp":"2026-06-11T16:14:46.374901Z","level":"info","event":"✅ Data inserted successfully","logger":"task.stdout"}

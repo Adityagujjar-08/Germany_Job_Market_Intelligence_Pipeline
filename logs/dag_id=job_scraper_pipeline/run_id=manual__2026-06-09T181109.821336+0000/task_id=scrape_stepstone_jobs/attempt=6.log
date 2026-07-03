@@ -1,0 +1,28 @@
+{"timestamp":"2026-06-09T18:28:28.367264Z","level":"info","event":"setup plugin alembic.autogenerate.schemas","logger":"alembic.runtime.plugins","filename":"plugins.py","lineno":37}
+{"timestamp":"2026-06-09T18:28:28.367499Z","level":"info","event":"setup plugin alembic.autogenerate.tables","logger":"alembic.runtime.plugins","filename":"plugins.py","lineno":37}
+{"timestamp":"2026-06-09T18:28:28.367581Z","level":"info","event":"setup plugin alembic.autogenerate.types","logger":"alembic.runtime.plugins","filename":"plugins.py","lineno":37}
+{"timestamp":"2026-06-09T18:28:28.367624Z","level":"info","event":"setup plugin alembic.autogenerate.constraints","logger":"alembic.runtime.plugins","filename":"plugins.py","lineno":37}
+{"timestamp":"2026-06-09T18:28:28.367661Z","level":"info","event":"setup plugin alembic.autogenerate.defaults","logger":"alembic.runtime.plugins","filename":"plugins.py","lineno":37}
+{"timestamp":"2026-06-09T18:28:28.367695Z","level":"info","event":"setup plugin alembic.autogenerate.comments","logger":"alembic.runtime.plugins","filename":"plugins.py","lineno":37}
+{"timestamp":"2026-06-09T18:28:28.550432Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":209}
+{"timestamp":"2026-06-09T18:28:28.550789Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/job_scraper_dag.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-09T18:28:28.785373Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-06-09T18:28:28.785608Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-06-09T18:28:28.785725Z","level":"info","event":"Current task name:scrape_stepstone_jobs","logger":"task.stdout"}
+{"timestamp":"2026-06-09T18:28:28.785791Z","level":"info","event":"Dag name:job_scraper_pipeline","logger":"task.stdout"}
+{"timestamp":"2026-06-09T18:28:28.786540Z","level":"info","event":"Starting StepStone scraping... (max 5 pages)","logger":"task.stdout"}
+{"timestamp":"2026-06-09T18:28:29.182371Z","level":"info","event":"Error in browser setup: BrowserType.launch: Executable doesn't exist at /home/pranav/.cache/ms-playwright/firefox-1522/firefox/firefox","logger":"task.stdout"}
+{"timestamp":"2026-06-09T18:28:29.182709Z","level":"info","event":"╔════════════════════════════════════════════════════════════╗","logger":"task.stdout"}
+{"timestamp":"2026-06-09T18:28:29.182883Z","level":"info","event":"║ Looks like Playwright was just installed or updated.       ║","logger":"task.stdout"}
+{"timestamp":"2026-06-09T18:28:29.183035Z","level":"info","event":"║ Please run the following command to download new browsers: ║","logger":"task.stdout"}
+{"timestamp":"2026-06-09T18:28:29.183132Z","level":"info","event":"║                                                            ║","logger":"task.stdout"}
+{"timestamp":"2026-06-09T18:28:29.183212Z","level":"info","event":"║     playwright install                                     ║","logger":"task.stdout"}
+{"timestamp":"2026-06-09T18:28:29.183307Z","level":"info","event":"║                                                            ║","logger":"task.stdout"}
+{"timestamp":"2026-06-09T18:28:29.183437Z","level":"info","event":"║ <3 Playwright Team                                         ║","logger":"task.stdout"}
+{"timestamp":"2026-06-09T18:28:29.183516Z","level":"info","event":"╚════════════════════════════════════════════════════════════╝","logger":"task.stdout"}
+{"timestamp":"2026-06-09T18:28:29.183599Z","level":"info","event":"No jobs scraped from StepStone","logger":"task.stdout"}
+{"timestamp":"2026-06-09T18:28:29.182433Z","level":"error","event":"Task failed with exception","logger":"task","filename":"task_runner.py","lineno":1347,"error_detail":[{"exc_type":"Exception","exc_value":"StepStone failed","exc_notes":[],"syntax_error":null,"is_cause":false,"frames":[{"filename":"/home/pranav/airflow/venv/lib/python3.14/site-packages/airflow/sdk/execution_time/task_runner.py","lineno":1263,"name":"run"},{"filename":"/home/pranav/airflow/venv/lib/python3.14/site-packages/airflow/sdk/execution_time/task_runner.py","lineno":1678,"name":"_execute_task"},{"filename":"/home/pranav/airflow/venv/lib/python3.14/site-packages/airflow/sdk/bases/operator.py","lineno":443,"name":"wrapper"},{"filename":"/home/pranav/airflow/venv/lib/python3.14/site-packages/airflow/providers/standard/operators/python.py","lineno":227,"name":"execute"},{"filename":"/home/pranav/airflow/venv/lib/python3.14/site-packages/airflow/providers/standard/operators/python.py","lineno":250,"name":"execute_callable"},{"filename":"/home/pranav/airflow/venv/lib/python3.14/site-packages/airflow/sdk/execution_time/callback_runner.py","lineno":97,"name":"run"},{"filename":"/home/pranav/airflow/dags/job_scraper_dag.py","lineno":43,"name":"run_stepstone"}],"is_group":false,"exceptions":[]}]}
+{"timestamp":"2026-06-09T18:28:29.184516Z","level":"info","event":"Task instance in failure state","logger":"task.stdout"}
+{"timestamp":"2026-06-09T18:28:29.184803Z","level":"info","event":"Task start","logger":"task.stdout"}
+{"timestamp":"2026-06-09T18:28:29.184985Z","level":"info","event":"Task:<Task(PythonOperator): scrape_stepstone_jobs>","logger":"task.stdout"}
+{"timestamp":"2026-06-09T18:28:29.185180Z","level":"info","event":"Failure caused by StepStone failed","logger":"task.stdout"}

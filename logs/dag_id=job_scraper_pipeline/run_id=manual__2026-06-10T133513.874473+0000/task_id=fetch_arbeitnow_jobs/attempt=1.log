@@ -1,0 +1,36 @@
+{"timestamp":"2026-06-10T13:35:17.642090Z","level":"info","event":"setup plugin alembic.autogenerate.schemas","logger":"alembic.runtime.plugins","filename":"plugins.py","lineno":37}
+{"timestamp":"2026-06-10T13:35:17.642306Z","level":"info","event":"setup plugin alembic.autogenerate.tables","logger":"alembic.runtime.plugins","filename":"plugins.py","lineno":37}
+{"timestamp":"2026-06-10T13:35:17.642385Z","level":"info","event":"setup plugin alembic.autogenerate.types","logger":"alembic.runtime.plugins","filename":"plugins.py","lineno":37}
+{"timestamp":"2026-06-10T13:35:17.642440Z","level":"info","event":"setup plugin alembic.autogenerate.constraints","logger":"alembic.runtime.plugins","filename":"plugins.py","lineno":37}
+{"timestamp":"2026-06-10T13:35:17.642481Z","level":"info","event":"setup plugin alembic.autogenerate.defaults","logger":"alembic.runtime.plugins","filename":"plugins.py","lineno":37}
+{"timestamp":"2026-06-10T13:35:17.642532Z","level":"info","event":"setup plugin alembic.autogenerate.comments","logger":"alembic.runtime.plugins","filename":"plugins.py","lineno":37}
+{"timestamp":"2026-06-10T13:35:27.318651Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":209}
+{"timestamp":"2026-06-10T13:35:27.319046Z","level":"info","event":"Filling up the DagBag from /home/pranav/airflow/dags/job_scraper_dag.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-06-10T13:35:29.906390Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-06-10T13:35:29.906728Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-06-10T13:35:29.906830Z","level":"info","event":"Current task name:fetch_arbeitnow_jobs","logger":"task.stdout"}
+{"timestamp":"2026-06-10T13:35:29.906890Z","level":"info","event":"Dag name:job_scraper_pipeline","logger":"task.stdout"}
+{"timestamp":"2026-06-10T13:35:29.923287Z","level":"info","event":"Starting ArbeitNow API fetch for IT jobs in Berlin","logger":"services.arbeitnow_csv","filename":"arbeitnow_csv.py","lineno":83}
+{"timestamp":"2026-06-10T13:35:29.923676Z","level":"info","event":"Fetching page 1...","logger":"services.arbeitnow_csv","filename":"arbeitnow_csv.py","lineno":87}
+{"timestamp":"2026-06-10T13:35:30.877070Z","level":"info","event":"Page 1: 100 jobs fetched. Total: 100","logger":"services.arbeitnow_csv","filename":"arbeitnow_csv.py","lineno":93}
+{"timestamp":"2026-06-10T13:35:30.877293Z","level":"info","event":"Fetching page 2...","logger":"services.arbeitnow_csv","filename":"arbeitnow_csv.py","lineno":87}
+{"timestamp":"2026-06-10T13:35:31.631055Z","level":"info","event":"Page 2: 100 jobs fetched. Total: 200","logger":"services.arbeitnow_csv","filename":"arbeitnow_csv.py","lineno":93}
+{"timestamp":"2026-06-10T13:35:31.631257Z","level":"info","event":"Fetching page 3...","logger":"services.arbeitnow_csv","filename":"arbeitnow_csv.py","lineno":87}
+{"timestamp":"2026-06-10T13:35:32.523065Z","level":"info","event":"Page 3: 100 jobs fetched. Total: 300","logger":"services.arbeitnow_csv","filename":"arbeitnow_csv.py","lineno":93}
+{"timestamp":"2026-06-10T13:35:32.523274Z","level":"info","event":"Fetching page 4...","logger":"services.arbeitnow_csv","filename":"arbeitnow_csv.py","lineno":87}
+{"timestamp":"2026-06-10T13:35:33.406992Z","level":"info","event":"Page 4: 100 jobs fetched. Total: 400","logger":"services.arbeitnow_csv","filename":"arbeitnow_csv.py","lineno":93}
+{"timestamp":"2026-06-10T13:35:33.407187Z","level":"info","event":"Fetching page 5...","logger":"services.arbeitnow_csv","filename":"arbeitnow_csv.py","lineno":87}
+{"timestamp":"2026-06-10T13:35:34.375430Z","level":"info","event":"Page 5: 100 jobs fetched. Total: 500","logger":"services.arbeitnow_csv","filename":"arbeitnow_csv.py","lineno":93}
+{"timestamp":"2026-06-10T13:35:34.375571Z","level":"info","event":"Fetching page 6...","logger":"services.arbeitnow_csv","filename":"arbeitnow_csv.py","lineno":87}
+{"timestamp":"2026-06-10T13:35:34.795396Z","level":"warning","event":"API returned status 429 on page 6","logger":"services.arbeitnow_csv","filename":"arbeitnow_csv.py","lineno":47}
+{"timestamp":"2026-06-10T13:35:34.796171Z","level":"info","event":"No jobs on page 6. Pagination complete.","logger":"services.arbeitnow_csv","filename":"arbeitnow_csv.py","lineno":90}
+{"timestamp":"2026-06-10T13:35:34.825916Z","level":"info","event":"Jobs after title filter: 495","logger":"services.arbeitnow_csv","filename":"arbeitnow_csv.py","lineno":61}
+{"timestamp":"2026-06-10T13:35:34.826783Z","level":"info","event":"Jobs after location filter: 91","logger":"services.arbeitnow_csv","filename":"arbeitnow_csv.py","lineno":64}
+{"timestamp":"2026-06-10T13:35:34.832786Z","level":"info","event":"Jobs after deduplication: 91","logger":"services.arbeitnow_csv","filename":"arbeitnow_csv.py","lineno":67}
+{"timestamp":"2026-06-10T13:35:34.865222Z","level":"info","event":"Saved 91 jobs to /home/pranav/airflow/dags/data/arbeitnow_jobs_2026-06-10_15-35-34.csv","logger":"services.arbeitnow_csv","filename":"arbeitnow_csv.py","lineno":76}
+{"timestamp":"2026-06-10T13:35:34.865361Z","level":"info","event":"✓ Successfully fetched 91 IT jobs from Berlin (5 pages)","logger":"services.arbeitnow_csv","filename":"arbeitnow_csv.py","lineno":113}
+{"timestamp":"2026-06-10T13:35:34.865671Z","level":"info","event":"Done. Returned value was: {'success': True, 'count': 91, 'message': 'Fetched 91 IT jobs in Berlin from 5 pages', 'file': '/home/pranav/airflow/dags/data/arbeitnow_jobs_2026-06-10_15-35-34.csv'}","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":229}
+{"timestamp":"2026-06-10T13:35:34.865877Z","level":"info","event":"Pushing xcom","ti":"RuntimeTaskInstance(id=UUID('019eb1be-85f3-7497-bfef-379bef203c4b'), task_id='fetch_arbeitnow_jobs', dag_id='job_scraper_pipeline', run_id='manual__2026-06-10T13:35:13.874473+00:00', try_number=1, dag_version_id=UUID('019ead83-c006-7f14-a165-012cd4ccd37c'), map_index=-1, hostname='DESKTOP-MH3PCE4.localdomain', context_carrier={'traceparent': '00-dd18a7bdf33621c44ce64ee2d343a8be-794669e94089e9d9-01'}, task=<Task(PythonOperator): fetch_arbeitnow_jobs>, bundle_instance=LocalDagBundle(name=dags-folder), max_tries=2, start_date=datetime.datetime(2026, 6, 10, 13, 35, 14, 478251, tzinfo=datetime.timezone.utc), end_date=None, state=<TaskInstanceState.RUNNING: 'running'>, is_mapped=False, rendered_map_index=None, sentry_integration='')","logger":"task","filename":"task_runner.py","lineno":1724}
+{"timestamp":"2026-06-10T13:35:35.437208Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-06-10T13:35:35.437474Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-06-10T13:35:35.437734Z","level":"info","event":"Task operator:<Task(PythonOperator): fetch_arbeitnow_jobs>","logger":"task.stdout"}
